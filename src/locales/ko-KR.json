@@ -1,5 +1,5 @@
 {
-	"title": "원신 기원 시뮬레이터",
+	"title": "Yuraverse",
 	"item": "아이템",
 	"character": "캐릭터",
 	"weapon": "무기",
@@ -173,8 +173,6 @@
 		"rateupNote": "최소 하나의 확률 UP 캐릭터 필요",
 		"yourBanners": "당신의 픽업 배너",
 		"createBanner": "커스텀 픽업 배너 만들기",
-		"limitation": "회원이 아닙니다. 일부 픽업 배너를 삭제해야 편집기를 사용할 수 있습니다.",
-		"memberToUnlock": "회원이 되어서 더 많은 픽업 배너 추가",
 		"incomplete": "미완성",
 		"inappropriate": "부적절한 콘텐츠!",
 		"lastSync": "마지막 동기화: {time}",
@@ -596,26 +594,6 @@
 		"clearCache": "캐시를 삭제하시겠습니까 ( {size} ) ? <small> 이 작업 이후로 캐시된 리소스를 다시 불러옵니다. </small>",
 		"resetButton": "지금 지우기",
 		"resetPrompt": "<strong> 모든 데이터 </strong>를 삭제하고 초기값으로 되돌리시겠습니까?",
-		"resetSuccess": "초기화 성공",
-		"proAccess": "프로 기능",
-		"getpro": "프로 기능 활성화",
-		"removeKey": "키 삭제",
-		"removeKeyConfirm": "현재 키를 삭제하시겠습니까? 새로운 키를 입력하기 전까지 모든 혜택을 이용할 수 없게됩니다!",
-		"getNewKey": "새로운 키를 여기서 구매하세요!",
-		"noKey": "키가 없으신가요?",
-		"verifyFail": "키를 검증하는 것을 실패했습니다. 인터넷 연결을 확인해주세요!",
-		"invalidKey": "유효하지 않은 키입니다.",
-		"keyExpired1": "만료된 키입니다!",
-		"keyExpired2": "당신의 키는 \"{key}\" {date} 이후로 만료되었습니다!",
-		"adFreeUser": "이미 프로 기능을 이용할 수 있습니다!",
-		"inputKeyPlaceholder": "키 입력",
-		"inputKeyTxt": "혜택을 받기 위해 키를 입력하세요 !",
-		"checkingKey": "저장된 키를 검증하는 중",
-		"benefit": "혜택",
-		"authorNotes": [
-			"광고 제거",
-			"무제한 커스텀 픽업 배너",
-			"같은 키를 {HSRWishSim}에 사용해 같은 혜택을 받을수 있습니다."
-		]
+		"resetSuccess": "초기화 성공"
 	}
 }

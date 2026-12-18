@@ -1,5 +1,5 @@
 {
-	"title": "Симулятор молитв Genshin Impact",
+	"title": "Yuraverse",
 	"item": "Предмет",
 	"character": "персонажей",
 	"weapon": "Оружие",
@@ -173,8 +173,6 @@
 		"rateupNote": "Minimum 1 Rate Up Character",
 		"yourBanners": "Your Banners",
 		"createBanner": "Create a Custom Banner",
-		"limitation": "You are not a member, please delete some banners to activate the editor",
-		"memberToUnlock": "Become a Member to Add More Banner",
 		"incomplete": "Incomplete",
 		"inappropriate": "Inappropriate Content!",
 		"lastSync": "Last Sync: {time}",
@@ -595,26 +593,6 @@
 		"clearCache": "Удалить кэш ({size})? <small>После этого действия все ассеты будут загружены заново!</small>",
 		"resetButton": "Перейти к удалению",
 		"resetPrompt": "Вы уверены, что хотите удалить <strong> все данные </strong> и восстановить настройки по умолчанию?",
-		"resetSuccess": "Сброс произведён успешно!",
-		"proAccess": "Pro Access",
-		"getpro": "Unlock Pro Access",
-		"removeKey": "Remove Key",
-		"removeKeyConfirm": "Are you sure to delete the current Key? You will lose all of these benefits until you re-enter the new key!",
-		"getNewKey": "Получить его вы можете здесь!",
-		"noKey": "Ещё нет ключа?",
-		"verifyFail": "Не удалось подтвердить ключ, проврьте ваше соединение.",
-		"invalidKey": "Ключ недействителен.",
-		"keyExpired1": "Expired Key!",
-		"keyExpired2": "Your key: \"{key}\" has expired since {date}!",
-		"adFreeUser": "You already have access to the pro features!",
-		"inputKeyPlaceholder": "Введите ключ",
-		"inputKeyTxt": "Input a Key to get more Benefits !",
-		"checkingKey": "Verifying Stored Access Key",
-		"benefit": "Benefits",
-		"authorNotes": [
-			"Ads Removed",
-			"Unlimited Custom Banners",
-			"You can use the same key for {HSRWishSim} to get the same benefits"
-		]
+		"resetSuccess": "Сброс произведён успешно!"
 	}
 }

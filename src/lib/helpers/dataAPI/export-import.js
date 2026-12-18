@@ -27,7 +27,7 @@ export const exportFileLegacy = async () => {
 	const anchor = document.createElement('a');
 
 	const date = new Date().toLocaleDateString();
-	anchor.download = `WishSimulator.App_Backup_${date}.bin`;
+	anchor.download = `Yuraverse_Backup_${date}.bin`;
 	anchor.href = (window.webkitURL || window.URL).createObjectURL(blob);
 	anchor.dataset.downloadurl = ['text/plain', anchor.download, anchor.href].join(':');
 	anchor.click();

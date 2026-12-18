@@ -1,5 +1,5 @@
 {
-	"title": "Genshin Impact Gebets-Simulator",
+	"title": "Yuraverse",
 	"item": "Item",
 	"character": "Charakter",
 	"weapon": "Waffe",
@@ -140,7 +140,7 @@
 		"uploadFailed": "Konnte Grafik nicht hochladen, bitte versuche es später erneut.",
 		"close": "Schließen",
 		"almostDone": "Fast fertig",
-		"shareText": "Lust dein Glück zu versuchen? Ziehe nun auf meinen {character} Banner im WishSimulator",
+		"shareText": "Lust dein Glück zu versuchen? Ziehe nun auf meinen {character} Banner auf Yuraverse",
 		"setPosition": "Set Position",
 		"next": "Next",
 		"move": "Move",
@@ -173,8 +173,6 @@
 		"rateupNote": "Mindestens 1 4-Sterneaktionsfigur",
 		"yourBanners": "Deine Banner",
 		"createBanner": "Erstelle eigenes Banner",
-		"limitation": "Du bist kein Premiummitglied. Bitte lösche zunächst einige Banner.",
-		"memberToUnlock": "Werde Premiummitglied, um beliebig viele Banner zu erstellen",
 		"incomplete": "Unvollständig",
 		"inappropriate": "Unangemessene Inhalte!",
 		"lastSync": "Letzte Synchronisation: {time}",
@@ -595,26 +593,6 @@
 		"clearCache": "Zwischenspeicher leeren ( {size} )? <small>Zwischengespeicherten Dateien werden danach erneut heruntergeladen! </small>",
 		"resetButton": "Jetzt Zurücksetzen",
 		"resetPrompt": "Bist du dir sicher dass du <strong> alle Daten </strong> löschen willst and zu den Standardeinstellungen zurückkehren möchtest?",
-		"resetSuccess": "Erfolgreich zurückgesetzt!",
-		"proAccess": "Premiumzugang",
-		"getpro": "Hier freischalten",
-		"removeKey": "Premiumschlüssel löschen",
-		"removeKeyConfirm": "Möchtest du deinen aktuellen Oremiumschlüssel wirklich löschen? Du verlierst alle Vorteile des Premiumzugangs, solange du keinen neuen Schlüssel hinterlegst!",
-		"getNewKey": "Neuen Schlüssel hier erhalten!",
-		"noKey": "Du hast keinen Schlüssel?",
-		"verifyFail": "Verifizierung des AdKeys fehlgeschlagen, Überprüfe deine Verbindung!",
-		"invalidKey": "Dein Schlüssel ist ungültig",
-		"keyExpired1": "Schlüssel abgelaufen!",
-		"keyExpired2": "Dein Schlüssel: \"{key}\" ist seit dem {date} abgelaufen!",
-		"adFreeUser": "Dein Premiumzugang ist bereits freigeschaltet!",
-		"inputKeyPlaceholder": "Schlüssel eingeben",
-		"inputKeyTxt": "Gebe hier deinen Premimumschlüssel ein",
-		"checkingKey": "Verifiziere hinterlegten Premimumschlüssel",
-		"benefit": "Vorteile",
-		"authorNotes": [
-			"Keine Werbung!",
-			"Beliebig viele eigene Banner!",
-			"Der Premiumschlüssel kann auch für {HSRWishSim} verwendet werden, um die gleichen Vorteile freizuschalten!"
-		]
+		"resetSuccess": "Erfolgreich zurückgesetzt!"
 	}
 }

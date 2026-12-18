@@ -43,7 +43,7 @@ export const factoryReset = async ({ clearCache = false, keepSetting = false } =
 		const balance = storageLocal.get('balance');
 		const probabilityRates = storageLocal.get('probabilityRates');
 		const exportData = storageLocal.get('export');
-		localStorage.removeItem('WishSimulator.App');
+		localStorage.removeItem('Yuraverse.App');
 
 		storageLocal.set('config', config);
 		storageLocal.set('pity', pity);
@@ -56,7 +56,7 @@ export const factoryReset = async ({ clearCache = false, keepSetting = false } =
 	// Remove all Settings
 	const locale = localConfig.get('locale');
 	const exportData = storageLocal.get('export');
-	localStorage.removeItem('WishSimulator.App');
+	localStorage.removeItem('Yuraverse.App');
 	if (locale) localConfig.set('locale', locale);
 	if (exportData?.id) storageLocal.set('export', exportData);
 

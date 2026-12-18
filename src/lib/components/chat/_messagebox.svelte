@@ -13,7 +13,7 @@
 	// Write to DB
 	const writeUserData = (userId, message) => {
 		const char = cookie.get('avatar');
-		push(ref(db, 'wishsim-chatroom'), {
+		push(ref(db, 'yuraverse-chatroom'), {
 			uid: userId,
 			name: cookie.get('nickName'),
 			pic: char.outfit || char.name,

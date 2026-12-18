@@ -1,6 +1,6 @@
 export const storageLocal = {
 	getData() {
-		const data = localStorage.getItem('WishSimulator.App');
+		const data = localStorage.getItem('Yuraverse.App');
 		if (!data) return { data: {} };
 		const parsed = JSON.parse(data);
 		return parsed;
@@ -14,13 +14,13 @@ export const storageLocal = {
 	set(key, value) {
 		const { data } = this.getData();
 		data[key] = value;
-		localStorage.setItem('WishSimulator.App', JSON.stringify({ data }));
+		localStorage.setItem('Yuraverse.App', JSON.stringify({ data }));
 	},
 
 	initEvent() {
 		const localStore = localStorage.setItem;
 		localStorage.setItem = function (key) {
-			if (key === 'WishSimulator.App') {
+			if (key === 'Yuraverse.App') {
 				const event = new Event('storageUpdate');
 				document.dispatchEvent(event);
 			}

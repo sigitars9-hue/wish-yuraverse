@@ -1,5 +1,5 @@
 {
-	"title": "Simulateur de vœux Genshin Impact",
+	"title": "Yuraverse",
 	"item": "Item",
 	"character": "Personnage",
 	"weapon": "Arme",
@@ -173,8 +173,6 @@
 		"rateupNote": "Minimum 1 Rate Up Character",
 		"yourBanners": "Your Banners",
 		"createBanner": "Create a Custom Banner",
-		"limitation": "You are not a member, please delete some banners to activate the editor",
-		"memberToUnlock": "Become a Member to Add More Banner",
 		"incomplete": "Incomplete",
 		"inappropriate": "Inappropriate Content!",
 		"lastSync": "Last Sync: {time}",
@@ -595,26 +593,6 @@
 		"clearCache": "Nettoyer le cache ( {size} ) ? <small> Vous devrez re-télécharger toutes les ressources en cache après cette ation! </small>",
 		"resetButton": "Réinitialier maintenant",
 		"resetPrompt": "Voulez-vous vraiment supprimer <strong> Toutes les Données </strong> et restaurer l'état par défaut?",
-		"resetSuccess": "Réinitialisation réussie",
-		"proAccess": "Pro Access",
-		"getpro": "Unlock Pro Access",
-		"removeKey": "Remove Key",
-		"removeKeyConfirm": "Are you sure to delete the current Key? You will lose all of these benefits until you re-enter the new key!",
-		"getNewKey": "Obtenez-en une nouvelle ici !",
-		"noKey": "Vous n'avez pas de clé ?",
-		"verifyFail": "Vérification de l'AdKey échouée, Vérifieez votre connexion !",
-		"invalidKey": "Votre clé est invalide",
-		"keyExpired1": "Clé expirée !",
-		"keyExpired2": "Votre clé: \"{key}\" est expirée depuis le {date}!",
-		"adFreeUser": "You already have access to the pro features!",
-		"inputKeyPlaceholder": "Entrez la clé",
-		"inputKeyTxt": "Input a Key to get more Benefits !",
-		"checkingKey": "Verifying Stored Access Key",
-		"benefit": "Benefits",
-		"authorNotes": [
-			"Ads Removed",
-			"Unlimited Custom Banners",
-			"You can use the same key for {HSRWishSim} to get the same benefits"
-		]
+		"resetSuccess": "Réinitialisation réussie"
 	}
 }

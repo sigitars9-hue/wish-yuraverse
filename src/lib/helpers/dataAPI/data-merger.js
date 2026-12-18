@@ -46,7 +46,7 @@ const replaceData = async ({ settings, histories, banners } = {}) => {
 	const { date } = storageLocal.get('export');
 	settings.data.export.date = date;
 	const settingString = JSON.stringify(settings);
-	localStorage.setItem('WishSimulator.App', settingString);
+	localStorage.setItem('Yuraverse.App', settingString);
 	updateSiteSettings(settings.data);
 };
 

@@ -19,7 +19,7 @@ If you persist in violating these rules, I will take actions such as blocking yo
 
 ### Data Storage and Privacy:
 
-Each banner you create is securely stored in your browser's local memory. At **WishSimulator.App**, I try to prioritize your privacy, and I want to assure you that I neither collect nor store your banner data in cloud storage unless you choose to click the Share Button explicitly.
+Each banner you create is securely stored in your browser's local memory. At **Yuraverse**, I try to prioritize your privacy, and I want to assure you that I neither collect nor store your banner data in cloud storage unless you choose to click the Share Button explicitly.
 
 It's important to note that in the event of an unforeseen incident on your device, leading to the clearing of your browser's storage, all the data associated with your banners will be lost. Consequently, you will be unable to edit any banners previously created. I recommend exercising caution and regularly backing up your data to prevent any inadvertent loss
 

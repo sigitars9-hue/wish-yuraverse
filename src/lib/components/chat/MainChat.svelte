@@ -49,17 +49,17 @@
 
 	let messages = [
 		{
-			uid: 'nang441',
-			name: 'nang441',
+			uid: 'ryuu',
+			name: 'ryuu',
 			pic: 'nahida',
 			pro: false,
 			message:
-				'Welcome to the WishSimulator.App! Please be polite in this chat room! Everything in here will be cleaned every 3 hours.'
+				'Welcome to Yuraverse! Please be polite in this chat room! Everything in here will be cleaned every 3 hours.'
 		}
 	];
 
 	// Read & Listen DB
-	const dataRef = query(ref(db, 'wishsim-chatroom'), limitToLast(5));
+	const dataRef = query(ref(db, 'yuraverse-chatroom'), limitToLast(5));
 	onChildAdded(dataRef, (data) => {
 		const { uid, name, pic, pro, message } = data.toJSON();
 		const key = data.key.split('-')[1];

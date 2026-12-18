@@ -1,5 +1,5 @@
 {
-	"title": "Simulador De Orações Do Genshin Impact",
+	"title": "Yuraverse",
 	"item": "Item",
 	"character": "Personagem",
 	"weapon": "Arma",
@@ -173,8 +173,6 @@
 		"rateupNote": "Minimum 1 Rate Up Character",
 		"yourBanners": "Your Banners",
 		"createBanner": "Create a Custom Banner",
-		"limitation": "You are not a member, please delete some banners to activate the editor",
-		"memberToUnlock": "Become a Member to Add More Banner",
 		"incomplete": "Incomplete",
 		"inappropriate": "Inappropriate Content!",
 		"lastSync": "Last Sync: {time}",
@@ -595,26 +593,6 @@
 		"clearCache": "Limpar memória em cachê ( {size} ) ? <small> Você precisará baixar novamente os arquivos de cachê depois desta ação!</small>",
 		"resetButton": "Resetar agora",
 		"resetPrompt": "Você tem certeza que deseja limpar <strong> Todos os dados </strong> e restaurar o padrão ?",
-		"resetSuccess": "Resetado com Sucesso",
-		"proAccess": "Pro Access",
-		"getpro": "Unlock Pro Access",
-		"removeKey": "Remove Key",
-		"removeKeyConfirm": "Are you sure to delete the current Key? You will lose all of these benefits until you re-enter the new key!",
-		"getNewKey": "Consiga uma nova Aqui!",
-		"noKey": "Não pusse uma Chave de Anúncios?",
-		"verifyFail": "Falha ao verificar a Chave de Anúncios, verifique sua conexão !",
-		"invalidKey": "Esta chave não é mais válida",
-		"keyExpired1": "Chave Expirada!",
-		"keyExpired2": "Sua chave: \"{key}\" está expirada deste a data {date}!",
-		"adFreeUser": "You already have access to the pro features!",
-		"inputKeyPlaceholder": "Digite a chave",
-		"inputKeyTxt": "Input a Key to get more Benefits !",
-		"checkingKey": "Verifying Stored Access Key",
-		"benefit": "Benefits",
-		"authorNotes": [
-			"Ads Removed",
-			"Unlimited Custom Banners",
-			"You can use the same key for {HSRWishSim} to get the same benefits"
-		]
+		"resetSuccess": "Resetado com Sucesso"
 	}
 }

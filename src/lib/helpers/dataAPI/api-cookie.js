@@ -1,6 +1,6 @@
 const _getAllCookies = () => {
 	const splitted = document.cookie.split('; ');
-	const cuuid = splitted.find((row) => row.startsWith(`WishSimulator=`));
+	const cuuid = splitted.find((row) => row.startsWith(`Yuraverse=`));
 	return cuuid ? JSON.parse(cuuid.split('=')[1]) : {};
 };
 
@@ -9,7 +9,7 @@ const _setCookies = (value) => {
 	const d = new Date();
 	d.setTime(d.getTime() + 365 * 24 * 60 * 60 * 1000);
 	let expires = 'expires=' + d.toUTCString();
-	document.cookie = `WishSimulator=${stringToSet};${expires};SameSite=Lax; Secure;path=/`;
+	document.cookie = `Yuraverse=${stringToSet};${expires};SameSite=Lax; Secure;path=/`;
 };
 
 export const cookie = {
@@ -32,6 +32,6 @@ export const cookie = {
 		const d = new Date();
 		d.setTime(d.getTime() - 1 * 24 * 60 * 60 * 1000);
 		let expires = 'expires=' + d.toUTCString();
-		document.cookie = `WishSimulator=;${expires};SameSite=Lax; Secure;path=/`;
+		document.cookie = `Yuraverse=;${expires};SameSite=Lax; Secure;path=/`;
 	}
 };

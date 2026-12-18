@@ -2,7 +2,7 @@ import { browser } from '$app/environment';
 import { openDB } from 'idb';
 
 const version = 3;
-const DBName = 'WishSimulator';
+const DBName = 'Yuraverse';
 
 let IndexedDB;
 

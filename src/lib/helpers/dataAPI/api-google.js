@@ -55,7 +55,7 @@ const SCOPES = 'https://www.googleapis.com/auth/drive.appdata';
 // 		try {
 // 			const { result = {} } = await gapi.client.drive.files.list({
 // 				spaces: 'appDataFolder',
-// 				q: "name = 'Genshin-WishSimulatorApp.json'"
+// 				q: "name = 'Yuraverse-App.json'"
 // 			});
 
 // 			const { files } = result;

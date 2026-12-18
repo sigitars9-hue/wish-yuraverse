@@ -67,7 +67,7 @@ export const verifyFSPermission = async (fileHandle, { checkOnly = false } = {})
 
 const getNewFileHandle = () => {
 	const date = new Date().toLocaleDateString();
-	const suggestedName = `WishSimulator.App_Backup_${date}.bin`;
+	const suggestedName = `Yuraverse_Backup_${date}.bin`;
 	// For Chrome 86 and later...
 	if ('showSaveFilePicker' in window) {
 		const opts = {

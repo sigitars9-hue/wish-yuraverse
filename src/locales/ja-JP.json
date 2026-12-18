@@ -1,5 +1,5 @@
 {
-	"title": "原神祈願シミュ",
+	"title": "Yuraverse",
 	"item": "アイテム",
 	"character": "キャラクター",
 	"weapon": "武器",
@@ -173,8 +173,6 @@
 		"rateupNote": "一人以上を選択",
 		"yourBanners": "My祈願",
 		"createBanner": "カスタム祈願の作成",
-		"limitation": "あなたはメンバーではありません。エディタを有効にするには，いくつかの祈願を削除してください。",
-		"memberToUnlock": "会員になってより多くの祈願を追加",
 		"incomplete": "未完成",
 		"inappropriate": "不適切な内容です！",
 		"lastSync": "最後の同期: {time}",
@@ -595,22 +593,6 @@
 		"clearCache": "キャッシュ ( {size} ) をクリア <small>消去後はページを再読み込みしてください</small>",
 		"resetButton": "リセット",
 		"resetPrompt": "本当に <strong>すべてのデータ</strong> を消去して初期状態に戻しますか？",
-		"resetSuccess": "リセット成功",
-		"proAccess": "プロ版",
-		"getpro": "プロ版の獲得",
-		"removeKey": "キーの消去",
-		"removeKeyConfirm": "現在のキーを削除してよろしいですか？新しいキーを再入力するまで，これらの特典はすべて失われます！",
-		"getNewKey": "こちらから入手できます！",
-		"noKey": "キーを持っていませんか？",
-		"verifyFail": "キーの検証に失敗しました。接続を確認してください！",
-		"invalidKey": "あなたのキーは有効ではありません",
-		"keyExpired1": "キーが期限切れです!",
-		"keyExpired2": "あなたのキー: \"{key}\" は{date}から期限切れです!",
-		"adFreeUser": "あなたはすでにプロ版を利用できます！",
-		"inputKeyPlaceholder": "キーを入力",
-		"inputKeyTxt": "キーを入力して特典を獲得",
-		"checkingKey": "保存されたキーの検証中",
-		"benefit": "特典",
-		"authorNotes": ["広告の除去", "無制限の自作祈願", "{HSRWishSim} でも同じキーで特典を得られます"]
+		"resetSuccess": "リセット成功"
 	}
 }

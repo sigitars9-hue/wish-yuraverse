@@ -1,5 +1,5 @@
 {
-	"title": "Giả Lập Cầu Nguyện Genshin Impact",
+	"title": "Yuraverse",
 	"item": "Item",
 	"character": "Nhân Vật",
 	"weapon": "Vũ Khí",
@@ -173,8 +173,6 @@
 		"rateupNote": "Minimum 1 Rate Up Character",
 		"yourBanners": "Your Banners",
 		"createBanner": "Create a Custom Banner",
-		"limitation": "You are not a member, please delete some banners to activate the editor",
-		"memberToUnlock": "Become a Member to Add More Banner",
 		"incomplete": "Incomplete",
 		"inappropriate": "Inappropriate Content!",
 		"lastSync": "Last Sync: {time}",
@@ -595,26 +593,6 @@
 		"clearCache": "Clear Caches ( {size} ) ? <small>You will re-load the assets after this action!</small>",
 		"resetButton": "Xoá sạch ngay lập tức",
 		"resetPrompt": "Bạn có chắc muốn xoá <strong> Tất cả dữ liệu </strong> và khôi phục cài đặt gốc ?",
-		"resetSuccess": "Đặt lại thành công",
-		"proAccess": "Pro Access",
-		"getpro": "Unlock Pro Access",
-		"removeKey": "Remove Key",
-		"removeKeyConfirm": "Are you sure to delete the current Key? You will lose all of these benefits until you re-enter the new key!",
-		"getNewKey": "Get a new one Here!",
-		"noKey": "Don't have a key?",
-		"verifyFail": "Failed to verifying AdKey, Check your Connection",
-		"invalidKey": "Your key is invalid",
-		"keyExpired1": "Expired Key!",
-		"keyExpired2": "Your key: \"{key}\" has expired since {date}!",
-		"adFreeUser": "You already have access to the pro features!",
-		"inputKeyPlaceholder": "Enter Key",
-		"inputKeyTxt": "Input a Key to get more Benefits !",
-		"checkingKey": "Verifying Stored Access Key",
-		"benefit": "Benefits",
-		"authorNotes": [
-			"Ads Removed",
-			"Unlimited Custom Banners",
-			"You can use the same key for {HSRWishSim} to get the same benefits"
-		]
+		"resetSuccess": "Đặt lại thành công"
 	}
 }

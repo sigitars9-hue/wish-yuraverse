@@ -1,5 +1,5 @@
 {
-	"title": "Simulator Permohonan Genshin Impact",
+	"title": "Yuraverse",
 	"item": "Item",
 	"character": "Karakter",
 	"weapon": "Senjata",
@@ -173,8 +173,6 @@
 		"rateupNote": "Minimal 1 Karakter 4★",
 		"yourBanners": "Banner Milikmu",
 		"createBanner": "Buat Bannermu Sendiri",
-		"limitation": "Kamu bukan Member, Hapus beberapa banner untuk mengaktifkan fitur Edit",
-		"memberToUnlock": "Jadilah Member untuk menambah lebih banyak Banner",
 		"incomplete": "Incomplete",
 		"inappropriate": "Konten Tidak Pantas!",
 		"lastSync": "Last Sync: {time}",
@@ -595,26 +593,6 @@
 		"clearCache": "Hapus Cache ( {size} )? <small> Asset dalam cache akan dimuat ulang setelah tindakan ini!</small>",
 		"resetButton": "Reset Sekarang",
 		"resetPrompt": "Apakah kamu yakin untuk menghapus <strong> Semua Data </strong> dan mengembalikan aplikasi seperti semula?",
-		"resetSuccess": "Berhasil me-Reset",
-		"proAccess": "Akses Pro",
-		"getpro": "Dapatkan Akses Pro",
-		"removeKey": "Remove Key",
-		"removeKeyConfirm": "Are you sure to delete the current Key? You will lose all of these benefits until you re-enter the new key!",
-		"getNewKey": "Dapatkan Access Key baru di sini!",
-		"noKey": "Belum memiliki Access Key?",
-		"verifyFail": "Gagal terhubung untuk memverifikasi Access Key!",
-		"invalidKey": "Access tidak valid",
-		"keyExpired1": "Access Key Kadaluarsa!",
-		"keyExpired2": "Access Key \"{key}\" sudah kadaluarsa sejak {date}!",
-		"adFreeUser": "Kamu sudah memiliki akses Pro!",
-		"inputKeyPlaceholder": "Masukkan Access Key",
-		"inputKeyTxt": "Masukkan Access Key untuk mendapatkan Akses Pro!",
-		"checkingKey": "Sedang memverifikasi Access Key Tersimpan",
-		"benefit": "Benefits",
-		"authorNotes": [
-			"Ads Removed",
-			"Unlimited Custom Banners",
-			"You can use the same key for {HSRWishSim} to get the same benefits"
-		]
+		"resetSuccess": "Berhasil me-Reset"
 	}
 }
