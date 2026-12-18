@@ -56,7 +56,7 @@
 		directLoad = !!path[1];
 		preview = path[1] === 'screen';
 
-		const validPaths = ['adkey', 'bnlist', 'install', 'privacy-policy', 'screen'];
+		const validPaths = ['bnlist', 'install', 'privacy-policy', 'screen'];
 		const isPathValid = validPaths.includes(path[1].toLowerCase());
 		const redirect = path[1] && !isPathValid;
 		return redirect;
@@ -183,7 +183,7 @@
 		class="uid"
 		title="Try Your Luck by this Simulator"
 	>
-		WishSimulator.App
+		Yuraverse
 	</a>
 </main>
 

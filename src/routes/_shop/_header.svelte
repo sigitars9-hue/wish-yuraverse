@@ -46,7 +46,7 @@
 			</button>
 		{/if}
 		{#if activeShop === 'donate'}
-			<span> Thank you for every donation you have given to me, I realy appreciate it.</span>
+			<span> Thank you for every donation you have given to Yuraverse, we really appreciate it.</span>
 		{:else}
 			<span> {$t('shop.noLimitTime')} </span>
 		{/if}

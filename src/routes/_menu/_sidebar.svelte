@@ -17,10 +17,6 @@
 			<button on:click={() => selectMenu('customBanner')}> {$t('menu.customBanner')} </button>
 		</div>
 
-		<div class="menu-item" class:active={activeContent === 'proAccess'}>
-			<button on:click={() => selectMenu('proAccess')}> {$t('menu.proAccess')} </button>
-		</div>
-
 		<div class="menu-item" class:active={activeContent === 'updates'}>
 			<button on:click={() => selectMenu('updates')}> {$t('menu.updates')} </button>
 		</div>

@@ -110,7 +110,7 @@
 	transition:fade={{ duration: 250 }}
 >
 	{#if onshot}
-		<div class="uid">WishSimulator.App</div>
+		<div class="uid">Yuraverse</div>
 	{/if}
 
 	{#if preview && !isOwned}

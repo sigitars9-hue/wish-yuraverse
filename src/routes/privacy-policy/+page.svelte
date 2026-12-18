@@ -12,14 +12,13 @@
 
 <section>
 	<header>
-		<h1>Privacy Policy for WishSimulator.App</h1>
-		<h2>Genshin Impact Wish Simulator</h2>
+		<h1>Privacy Policy for Yuraverse</h1>
+		<h2>Yuraverse</h2>
 	</header>
 
 	<article>
 		{@html html}
 
-		<span id="ezoic-privacy-policy-embed" />
 	</article>
 </section>
 

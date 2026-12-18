@@ -14,7 +14,7 @@
 	export let blob;
 
 	$: shareLink = shareURL || window.location.origin;
-	let shareText = 'Come and try this Genshin Impact Wish Simulator!';
+	let shareText = 'Come and try Yuraverse!';
 	let showToast = false;
 
 	const closeShot = getContext('closeShot');
@@ -41,7 +41,7 @@
 
 	const saveHandler = () => {
 		playSfx();
-		saveAs(blob, `WishSimulator.App - ${new Date().toLocaleString()}.png`);
+		saveAs(blob, `Yuraverse - ${new Date().toLocaleString()}.png`);
 		addFunds();
 	};
 
@@ -68,7 +68,7 @@
 				url: shareLink
 			};
 
-			const files = new File([blob], `WishSimulator.App - ${new Date().toLocaleString()}.png`, {
+			const files = new File([blob], `Yuraverse - ${new Date().toLocaleString()}.png`, {
 				type: blob.type,
 				lastModified: new Date().getTime()
 			});

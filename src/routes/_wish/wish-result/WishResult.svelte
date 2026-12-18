@@ -130,7 +130,7 @@
 	out:fade={{ duration: 250 }}
 >
 	<!-- Preview Only -->
-	<div class="uid">WishSimulator.App</div>
+	<div class="uid">Yuraverse</div>
 	<img
 		src={$assets[`genshin-logo${isYuanshen ? '-cn' : ''}.webp`]}
 		alt="genshin logo"

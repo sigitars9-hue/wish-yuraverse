@@ -216,7 +216,7 @@
 							</div>
 						{:else}
 							<div class="item blank locked">
-								<button class="add" on:click={() => selectMenu('proAccess')}>
+								<button class="add" on:click={() => customizeBanner()}>
 									<i class="gi-lock" />
 									<span>{$t('customBanner.memberToUnlock')}</span>
 								</button>

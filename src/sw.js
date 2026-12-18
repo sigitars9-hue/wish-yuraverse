@@ -5,7 +5,7 @@ import { CacheFirst, NetworkFirst } from 'workbox-strategies';
 import { CacheableResponsePlugin } from 'workbox-cacheable-response';
 import { ExpirationPlugin } from 'workbox-expiration/ExpirationPlugin';
 
-const cacheVersion = 'v3';
+const cacheVersion = 'v4';
 const maxAgeSeconds = 15 * 24 * 60 * 60; // 15 Days
 const maxEntries = 60;
 
@@ -14,7 +14,7 @@ skipWaiting();
 cleanupOutdatedCaches();
 
 setCacheNameDetails({
-	prefix: 'WishSim',
+	prefix: 'Yuraverse',
 	precache: 'Core',
 	suffix: cacheVersion
 });
@@ -92,7 +92,7 @@ registerRoute(
 		const cdnParser = url.href.match('/js/image-cdn');
 		const isIcons = url.pathname.match('/icons');
 		const isStatic = url.pathname.match(new RegExp('.(?:css|js|json)$'));
-		const validOrigin = url.origin.match(new RegExp(/wishsimulator/));
+		const validOrigin = url.origin === self.location.origin;
 		return (cdnParser || isIcons || isStatic) && validOrigin;
 	},
 	new NetworkFirst({

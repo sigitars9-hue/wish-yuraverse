@@ -16,7 +16,7 @@ const adKey = {
 };
 
 const verifyKey = async () => {
-	proUser.set(false);
+	proUser.set(true);
 	showAd.set(false);
 };
 

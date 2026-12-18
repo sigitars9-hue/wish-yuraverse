@@ -52,13 +52,13 @@
 		try {
 			playSfx();
 			const generalDataToShare = {
-				title: `${character} Wish Simulator`,
+				title: `${character} Yuraverse`,
 				text: shareText,
 				url: shareLink
 			};
 
 			const blob = base64ToBlob(thumbnail);
-			const files = new File([blob], `WishSimulator.App - ${new Date().toLocaleString()}.png`, {
+			const files = new File([blob], `Yuraverse - ${new Date().toLocaleString()}.png`, {
 				type: blob.type,
 				lastModified: new Date().getTime()
 			});

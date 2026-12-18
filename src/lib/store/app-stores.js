@@ -32,7 +32,7 @@ export const wishAmount = writable('default');
 export const multipull = writable(10);
 
 // other
-export const proUser = writable(false);
+export const proUser = writable(true); // Yuraverse: semua fitur terbuka, tanpa membership
 export const showAd = writable(false);
 export const mobileMode = writable(false);
 export const isMobile = writable(false);
